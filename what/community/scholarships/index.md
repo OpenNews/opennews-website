@@ -11,20 +11,20 @@ alt="Journalists gather at a conference event, smiling and conversing in a brigh
 
 # {{ page.title }}
 
-OpenNews can help you pay for events and programs that develop your work as a journalist. Attend a conference, take a class, join a training, sign up for a leadership program—you know best what you need. If cost is a hardship, we want to help.
+OpenNews can help you pay for events and programs that develop your work as a journalist. Attend a conference, take a class, join a training, sign up for a leadership program — you know best what you need. If cost is a hardship, we want to help.
 
 **Key things to know:**
 
-- These scholarships are for U.S.-based journalists, especially those working with data, tech or code. This program is one way we can help people in those roles build skills and connections to make their newsrooms more equitable and just.
+- These scholarships are for U.S.-based journalists, especially if you're part of an underrepresented community in news or an organization with limited access to training. This program is one way we can help people in those roles build skills and connections to make their newsrooms more equitable and just.
 - This program is designed to do two things: help you expand your comfort zone and strengthen your support network of colleagues and peers.
 
 We're excited to hear about the event or program you want to be part of. Most importantly, what we want to know most is **_why_ you want to be there and _how_ you plan to use and share what you learn.**
 
 ## How to apply
 
-Applications are closed for 2026.
+[Applications for 2027 scholarships](https://airtable.com/appkTwIL7H4mf2XAq/pagTK0XiZJbYDyZyr/form) will remain open through Dec. 18. Fill it out at the link or at the bottom of this page.
 
-If you'd like to get notifications about key dates in this program, such as the next time applications are open, [our newsletter](https://eepurl.com/czSVTL) is a great way to stay up-to-date.
+If you'd like to get notifications about key dates in this program, like when applications open, [our newsletter](https://eepurl.com/czSVTL) is a great way to stay up-to-date.
 
 ## What this program offers
 
@@ -44,7 +44,7 @@ We love to help people participate in programs where they share something they'v
 
 ## Who should apply
 
-- U.S.-based journalists, especially those who work or have worked in data or code: developers, designers, reporters, editors, product thinkers, and newsroom allies. We want to see more people in these roles pushing for change in their newsrooms and helping them better reflect our communities.
+- U.S.-based journalists — especially those who work or have worked in data or code: developers, designers, reporters, editors, product thinkers, and newsroom allies. We want to see more people in these roles pushing for change in their newsrooms and helping them better reflect our communities.
 - People of color, women, journalists from local and regional news organizations, and other underrepresented groups in journalism, technology and leadership are strongly encouraged to apply.
 
 ## What happens after you apply
@@ -61,7 +61,7 @@ We added the “plus” to Scholarships+ because conference registration isn’t
 **How do you decide who will receive a stipend?**  
 OpenNews staff reviews all applications. We prioritize applications from members of communities underrepresented in journalism and technology and journalists from small and non-coastal newsrooms. We also prioritize applications that help someone take part in a program where they are speaking or otherwise making a major contribution.
 
-We look for applications from journalists who use data or design to help people understand their community and make it better, who write code or work in product to help a news organization make good on its mission or who are pushing for change in their newsrooms and helping them better reflect their communities. And we look for applications that have a plan for bringing new ideas into your work and sharing them with peers.
+We look for applications from journalists who use data, design or experimentation to help people understand their community and make it better or who are pushing for change in their newsrooms and helping them better reflect their communities. We actively look for applications that have a plan for bringing new ideas into your work and sharing those ideas with peers.
 
 **Can people outside of the U.S. apply for the scholarship?**  
 This program is available to U.S.-based applicants. We support international journalism in other ways, but the funding we have for this program is intended to support U.S. organizations.
@@ -84,3 +84,7 @@ These stipends are made possible by a grant from the Democracy Fund and contribu
 ## Questions?
 
 If you have any additional questions that we didn't cover here, [please reach out!](mailto:info@opennews.org)
+
+## Application ([external link](https://airtable.com/appkTwIL7H4mf2XAq/pagTK0XiZJbYDyZyr/form))
+
+<iframe class="airtable-embed" src="https://airtable.com/embed/appkTwIL7H4mf2XAq/pagTK0XiZJbYDyZyr/form" frameborder="0" onmousewheel="" width="100%" height="800" style="background: transparent; border: 1px solid #ccc;"></iframe>
