@@ -465,19 +465,12 @@ h2.headline {
 }
 #nav li {
   padding: 0px;
-
   margin: 0px;
-
   border-right-color: #bfbfbf;
-
   border-right-style: solid;
-
   border-right-width: 1px;
-
   text-align: left;
-
   display: inline;
-
   list-style-type: none;
 }
 #nav li:first-child a {
@@ -485,11 +478,8 @@ h2.headline {
 }
 #nav li:last-child {
   border-right-width: 0px;
-
   text-align: left;
-
   display: inline;
-
   list-style-type: none;
 }
 #nav li a {
@@ -638,7 +628,7 @@ iframe {
 
 article iframe {
   width: 98%;
-  height: auto;
+  /* height: auto; */
   margin-bottom: 10px;
 }
 
