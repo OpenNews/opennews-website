@@ -22,7 +22,7 @@ We're excited to hear about the event or program you want to be part of. Most im
 
 ## How to apply
 
-[Applications for 2027 scholarships](https://airtable.com/appkTwIL7H4mf2XAq/pagTK0XiZJbYDyZyr/form) will remain open through Dec. 18. Fill it out at the link or at the bottom of this page.
+[Applications for 2027 scholarships](https://airtable.com/appkTwIL7H4mf2XAq/pagTK0XiZJbYDyZyr/form) will remain open through Jan. 3, 2027. Fill it out at the link or at the bottom of this page.
 
 If you'd like to get notifications about key dates in this program, like when applications open, [our newsletter](https://eepurl.com/czSVTL) is a great way to stay up-to-date.
 
